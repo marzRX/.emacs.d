@@ -4,3 +4,6 @@ eln-cache/
 auto-save-list/
 .#init.el
 *~
+lisp/
+.#*
+#*#

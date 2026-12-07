@@ -55,3 +55,6 @@
 
 ;; オプション設定を有効にする場合はコメントを外してください
 ;; (load-file (expand-file-name "optional-settings.el" (file-name-directory load-file-name)))
+
+;; プログラミング用の設定（事前に bash clone_all.sh を実行しておくこと）
+;; (load-file (expand-file-name "programming.el" (file-name-directory load-file-name)))
